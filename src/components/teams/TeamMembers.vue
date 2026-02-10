@@ -46,6 +46,11 @@ export default {
   created() {
     this.loadTeam();
   },
+  // beforeRouteUpdate(to, from, next){
+  //   console.log("beforeRouteUpdate")
+  //   this.loadTeam()
+  //   next()
+  // },
   watch: {
     id() {
       this.loadTeam();
